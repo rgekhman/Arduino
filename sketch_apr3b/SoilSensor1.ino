@@ -16,7 +16,7 @@ int readSoil() {
 
 void setup() {
   Serial.begin(115200);   // USB serial only
-  mySerial.begin(115200, SERIAL_8N1, 9, 10);
+  mySerial.begin(57600, SERIAL_8N1, 9, 10);
  // RX = GPIO9, TX = GPIO10 (change if needed) 
   pinMode(SOIL_PIN, INPUT);
 }
